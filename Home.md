@@ -1,1 +1,2 @@
-Welcome to the odb-little-fortune-planet wiki!
+Little Fortune Planet breakdown!
+- [[Part 1: Brainstorming]]
